@@ -1,0 +1,6 @@
+*
+!/.gitignore
+!/README.md
+!/protocol.md
+!/literature.md
+!/budget.py
