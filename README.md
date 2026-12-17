@@ -18,4 +18,4 @@ The primary outcome is the change in mean English–Luganda chrF++ across both d
 - [Protocol](protocol.md) specifies the controls, evaluation and remaining work.
 - Run `python3 budget.py` to check the proposed batch and update totals. It uses no training data and does not train a model.
 
-Source: my Week 8 focused review and Week 10 manuscript draft. The full manuscript and underlying data remain outside this private repository.
+Source: my Week 8 focused review and Week 10 manuscript draft. The full manuscript and underlying data remain outside this repository.
